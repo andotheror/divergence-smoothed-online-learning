@@ -4,4 +4,4 @@ How much does an online learner lose when the reference measure is unknown? We c
 
 Keywords: smoothed online learning, hidden reference, f-divergence, minimax regret
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html) | [Earlier version DOI](https://doi.org/10.5281/zenodo.25544987) | [Archived PDF](main_old_20261222.pdf)
+[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/when-the-reference-is-hidden-sharp-regret-for-divergence-smoothed-online-learning.html) | [DOI](https://doi.org/10.5281/zenodo.25617280) | [Archived PDF](main_old_20261222.pdf)
